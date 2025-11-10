@@ -1,3 +1,8 @@
+/**
+ * @author Rene Rodriguez
+ * @date 11/9/2025
+ * @version 1.0
+ */
 #include <iostream>
 #include <string>
 #include <limits> // Used for input validation
@@ -15,7 +20,25 @@ using namespace std;
  * @return A valid, non-negative integer.
  */
 int getNonNegativeIntInput(string prompt) {
-
+    bool needInput = true;
+    int userInt;
+    cout << prompt << endl;
+    while (needInput){
+        cin >> userInt;
+        if (cin.fail())
+        {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            cout << "Invalid input, please enter a number" << endl;
+            continue;
+        }
+        if (userInt < 0){
+            cout << "Enter a positive number" << endl;
+        } else {
+            needInput = false;
+        }
+    }
+    return userInt;
 }
 
 /**
@@ -28,7 +51,26 @@ int getNonNegativeIntInput(string prompt) {
  * @return A valid, positive integer.
  */
 int getPositiveIntInput(string prompt) {
-
+    bool needInput = true;
+    int userInt;
+    cout << prompt << endl;
+    while (needInput){
+        cin >> userInt;
+        if (cin.fail())
+        {
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+            cout << "Invalid input, please enter a number" << endl;
+            continue;
+        }
+        if (userInt < 0){
+            cout << "Enter a positive number" << endl;
+        } else {
+            needInput = false;
+        }
+    }
+    return userInt;
+    
 }
 
 

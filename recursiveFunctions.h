@@ -1,6 +1,11 @@
 //
 // Created by Christopher Vaughn on 11/4/25.
 //
+/**
+ * @author Rene Rodriguez
+ * @date 11/9/2025
+ * @version 1.0
+ */
 
 #ifndef RECURSIONLABSTARTER_RECURSIVEFUNCTIONS_H
 #define RECURSIONLABSTARTER_RECURSIVEFUNCTIONS_H
